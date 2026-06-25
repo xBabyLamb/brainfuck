@@ -115,6 +115,11 @@ pub fn main(init: std.process.Init) !void {
                 }
                 read_tape_index += 1;
             },
+            '#' => {
+                try stdout.print("The work_tape_index is at:{} with value:{d}\n", .{ work_tape_index, work_tape[work_tape_index] });
+                try stdout.print("The read_tape_index is at:{} with input:{c}\n", .{ read_tape_index, token });
+                read_tape_index += 1;
+            },
             else => {
                 read_tape_index += 1;
             },
@@ -122,7 +127,6 @@ pub fn main(init: std.process.Init) !void {
         // std.debug.print("List length: {d}\n", .{list.items.len});
     }
 
-    try stdout.print("\n", .{});
     try stdout.flush();
 }
 
