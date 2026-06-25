@@ -1,6 +1,4 @@
-# Basic BrainFuck Interpreter Written in zig
-
-## Operation Supported by Interpreter
+# Operation Supported by Interpreter
 
      >	increment pointer
      <	decrement pointer
@@ -13,6 +11,6 @@
      #	display debugging info
 
 # To Build the Project
- ## Requirements - Zig 0.16
- ## Build Step -  zig build
+  - Requirements: Zig 0.16
+  -  Build Step:  zig build
 
