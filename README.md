@@ -11,3 +11,8 @@
      .	print value at pointer to output as a character
      ,	read one character from input into value at pointer
      #	display debugging info
+
+# To Build the Project
+ ## Requirements - Zig 0.16
+ ## Build Step -  zig build
+
