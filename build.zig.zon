@@ -1,0 +1,7 @@
+.{
+    .name = .brainfuck,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.16.0",
+    .paths = .{""},
+    .fingerprint = 0x8616795e8abb3b9a,
+}
